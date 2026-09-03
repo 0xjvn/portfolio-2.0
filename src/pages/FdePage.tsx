@@ -1,5 +1,12 @@
 import Chrome from "../components/Chrome";
-import { bothSides, building, fdeIntro, jobParts, thesis } from "../data/fde";
+import {
+  bothSides,
+  building,
+  fdeIntro,
+  jobParts,
+  supplyIq,
+  thesis,
+} from "../data/fde";
 
 export default function FdePage() {
   return (
@@ -8,6 +15,13 @@ export default function FdePage() {
         <p className="kicker">{fdeIntro.kicker}</p>
         <h1>{fdeIntro.headline}</h1>
         <div className="lede">
+          <p>
+            {fdeIntro.supplyIqLine.before}
+            <a href={supplyIq.url} target="_blank" rel="noreferrer">
+              SupplyIQ
+            </a>
+            {fdeIntro.supplyIqLine.after}
+          </p>
           {fdeIntro.lede.map((p) => (
             <p key={p}>{p}</p>
           ))}
@@ -16,7 +30,27 @@ export default function FdePage() {
 
       <section className="section">
         <h2 className="section-label">
-          <span className="index">01</span> The thesis
+          <span className="index">01</span> {supplyIq.label}
+        </h2>
+        <div className="case-study">
+          <h3>{supplyIq.heading}</h3>
+          {supplyIq.body.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+          <dl className="fact-grid case-study-proof">
+            {supplyIq.proof.map((item) => (
+              <div key={item.label} style={{ display: "contents" }}>
+                <dt>{item.label}</dt>
+                <dd>{item.detail}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <section className="section">
+        <h2 className="section-label">
+          <span className="index">02</span> The thesis
         </h2>
         {thesis.map((block) => (
           <div className="prose-block" key={block.heading}>
@@ -30,10 +64,10 @@ export default function FdePage() {
 
       <section className="section">
         <h2 className="section-label">
-          <span className="index">02</span> What the work actually is
+          <span className="index">03</span> What the work actually is
         </h2>
         <p className="lead-line">
-          Three moves, in order. The middle one is where most people underinvest.
+          The workflow, broken down. The middle part is where most people underinvest.
         </p>
         <div className="parts">
           {jobParts.map((part) => (
@@ -50,7 +84,7 @@ export default function FdePage() {
 
       <section className="section">
         <h2 className="section-label">
-          <span className="index">03</span> {bothSides.heading}
+          <span className="index">04</span> {bothSides.heading}
         </h2>
         <div className="prose-block">
           {bothSides.body.map((p) => (
@@ -61,7 +95,7 @@ export default function FdePage() {
 
       <section className="section">
         <h2 className="section-label">
-          <span className="index">04</span> {building.heading}
+          <span className="index">05</span> {building.heading}
         </h2>
         <p className="lead-line">{building.intro}</p>
         <div className="parts">

@@ -20,8 +20,8 @@ export default function Writing() {
           </a>
         </h3>
         <p>
-          Occasional write-ups on client internals and protocol work -
-          including the reasoning behind the EIP-8141 draft implementation.
+          Notes on client internals and protocol work, including why I drafted
+          EIP-8141.
         </p>
       </div>
     </section>

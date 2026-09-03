@@ -5,28 +5,24 @@ export default function Intro() {
     <section className="intro">
       <p className="kicker">{identity.role}</p>
       <h1>
-        I work on <em>Ethereum clients</em> - and the backend systems around
+        I work on <em>Ethereum clients</em> and the backend systems around
         them.
       </h1>
       <p className="lede">
-        I'm {identity.name} - recognized in the{" "}
+        I'm {identity.name}. I'm in the{" "}
         <strong>top 100 contributors</strong> to go-ethereum, the primary
         implementation of a globally distributed, fault-tolerant network
-        securing over <strong>$300B</strong> in assets, with merged work
-        across both the execution and consensus layers including <strong>lodestar , lodestar-z and eth2-client-store</strong> repo's. I'm the author of{" "}
+        securing over <strong>$300B</strong> in assets. I have merged work on
+        the execution and consensus sides, including <strong>Lodestar, lodestar-z, and eth-clients e2store</strong>. I also write{" "}
         <a href={pqEth2.url}>
           <strong>PQ-Eth2</strong>
         </a>
-        , a book on post-quantum migration from a consensus-client
-        perspective. By day I'm at Vlinder, building the backend
-        systems production teams actually run on - and a post-quantum fork with cryptographic agility and NIST approved Signatures.
+        , a book-length set of notes on post-quantum migration in consensus
+        clients. At Vlinder I build backend systems and work on a post-quantum Geth fork using NIST-approved signatures.
       </p>
       <div className="meta-row">
         <span className="locale">{identity.location}</span>
         <a href={`mailto:${identity.email}`}>{identity.email}</a>
-        <a href={identity.github} target="_blank" rel="noreferrer">
-          github.com/{identity.githubHandle}
-        </a>
       </div>
     </section>
   );

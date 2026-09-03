@@ -31,12 +31,10 @@ export interface ExperienceEntry {
 }
 
 export const identity = {
-  name: "Jeevan Siddharth R",
-  role: "Core Protocol Engineer · Backend engineer",
+  name: "Jeevan Siddharth",
+  role: "Engineer working across AI products, protocol, and backend systems",
   location: "Bangalore, India",
   email: "jeevansiddusb@gmail.com",
-  github: "https://github.com/0xjvn",
-  githubHandle: "0xjvn",
   linkedin: "https://www.linkedin.com/in/jeevansiddharth/",
   medium: "https://medium.com/@0xjvn",
   gethContributions: "https://github.com/ethereum/go-ethereum/commits?author=0xjvn",
@@ -58,14 +56,14 @@ export interface Track {
 /** The three doors on the landing page. Order here is the display order. */
 export const tracks: Track[] = [
   {
-    id: "software",
+    id: "fde",
     index: "01",
-    path: "/software",
-    name: "Software Engineering",
-    discipline: "Backend & distributed systems",
+    path: "/fde",
+    name: "Forward Deployed Engineering",
+    discipline: "AI deployment & customer systems",
     blurb:
-      "Structured backends and fault-tolerant distributed systems in TypeScript and Go. Orchestration, durable workflows, and low-level performance.",
-    proof: ["NestJS · Temporal", "hexagonal architecture", "0-to-1 systems"],
+      "I build LLM products around the work customers already do, then stay close enough to the deployment to make them hold up.",
+    proof: ["SupplyIQ · lead developer", "production LLM systems", "enterprise demos"],
   },
   {
     id: "blockchain",
@@ -74,22 +72,26 @@ export const tracks: Track[] = [
     name: "Blockchain Engineering",
     discipline: "Ethereum core & protocol",
     blurb:
-      "Merged work in the clients that run Ethereum, on both the execution and consensus layers, plus a book on the network's post-quantum future.",
+      "I contribute to Ethereum clients on the execution and consensus sides. I also write about post-quantum migration for consensus clients.",
     proof: ["go-ethereum · top 100", "Lodestar · lodestar-z", "PQ-Eth2 author"],
   },
   {
-    id: "fde",
+    id: "software",
     index: "03",
-    path: "/fde",
-    name: "Forward Deployed Engineering",
-    discipline: "AI at the deployment edge",
+    path: "/software",
+    name: "Software Engineering",
+    discipline: "Backend & distributed systems",
     blurb:
-      "The discipline of putting intelligence to work inside a real business: audit the workflow, prove it with evals, deploy it where the value is.",
-    proof: ["agents that recover", "evals over vibes", "business + code"],
+      "I build the backend pieces that tend to become painful later: workflows, access control, and systems that need to recover after failure.",
+    proof: ["NestJS · Temporal", "hexagonal architecture", "0-to-1 systems"],
   },
 ];
 
 export const resumes = [
+  {
+    label: "Résumé - forward deployed engineering",
+    file: "/Jeevan_Siddharth_FDE_Resume.pdf",
+  },
   {
     label: "Résumé - protocol / blockchain",
     file: "/Jeevan_Siddharth_BC_Resume.pdf",
@@ -103,7 +105,7 @@ export const resumes = [
 export const pqEth2 = {
   title: "PQ-Eth2",
   url: "https://pq-eth2.jeevansid.tech/",
-  line: "A living design document on how Ethereum consensus-layer clients can implement the post-quantum public-key registry - the reasoning, the moving parts, and implementation paths for the relevant parts of Lean Ethereum. Research is ongoing; the document evolves with it.",
+  line: "Notes on implementing the post-quantum public-key registry in Ethereum consensus clients. It follows the relevant Lean Ethereum work and changes as the research does.",
 };
 
 export const contributions: RepoContribution[] = [
@@ -221,7 +223,7 @@ export const contributions: RepoContribution[] = [
 ];
 
 export const draftWork = {
-  text: "Also drafted an implementation of EIP-8141 (native account abstraction) in go-ethereum to assess its complexity for client teams - deliberately unmerged; it exists to inform the protocol discussion.",
+  text: "I also drafted EIP-8141, native account abstraction, in go-ethereum. I left it unmerged because the point was to understand the client work and inform the discussion.",
   prLabel: "PR #33954",
   prUrl: "https://github.com/ethereum/go-ethereum/pull/33954",
 };
@@ -233,13 +235,13 @@ export const experience: ExperienceEntry[] = [
     period: "2025 - present",
     location: "Remote",
     summary:
-      "Ranked in the top 100 of ~1,400 all-time contributors to go-ethereum, the primary Ethereum execution client, securing over $300B in assets.",
+      "Top 100 of roughly 1,400 all-time go-ethereum contributors. Geth is Ethereum's primary execution client and secures more than $300B in assets.",
     groups: [
       {
         bullets: [
-          "Merged PRs across four repositories on both sides of the merge boundary: go-ethereum (EL), Lodestar and lodestar-z (CL), and the eth-clients e2store format specs.",
-          "Current thread: era files and history expiry - .ere support in geth's era store, Prague pruning points for Hoodi, and matching era-format fixes in both Lodestar implementations and the spec.",
-          "EIP work: implemented EIP-7954 (max contract size) against the execution-specs state tests; drafted EIP-8141 (native account abstraction) to size up client-side complexity.",
+          "Merged work in four repositories on either side of Ethereum's merge boundary. They are go-ethereum, Lodestar, lodestar-z, and the e2store format specs.",
+          "Recent work has focused on era files and history expiry. That includes .ere support in Geth, Prague pruning points for Hoodi, and matching fixes in Lodestar and the spec.",
+          "I implemented EIP-7954, which raises the contract-size limit, against execution-specs tests. I also drafted EIP-8141 to understand the client-side cost of native account abstraction.",
         ],
       },
     ],
@@ -253,18 +255,18 @@ export const experience: ExperienceEntry[] = [
       {
         heading: "Backend systems",
         bullets: [
-          "Engineered a modular NestJS backend on hexagonal architecture - strict separation of business logic, persistence, and transport.",
-          "Run long-lived, failure-prone workflows on Temporal.io with durable state recovery; built a plug-and-play onboarding module other teams adopt with zero rewrites.",
-          "Designed a project-planning engine on DAGs and the critical path method for dynamic task scheduling.",
-          "Own the AuthN/AuthZ pipeline: OAuth 2.0 with PKCE, JWT-based SSO, and granular RBAC/ABAC policies.",
+          "Built a modular NestJS backend with business logic, persistence, and transport kept apart.",
+          "Use Temporal for long-running workflows that resume after failures. I also built an onboarding module that other teams can configure without rewriting it.",
+          "Built a planning engine with DAGs and the critical path method to calculate schedules from task dependencies.",
+          "Own authentication and authorization. That includes OAuth 2.0 with PKCE, JWT-based SSO, and RBAC and ABAC policies.",
         ],
       },
       {
         heading: "Protocol engineering",
         bullets: [
-          "Built a custom Geth fork that replaces ECDSA with SLH-DSA post-quantum signatures - rewrote the core/types transaction envelope for quantum-safe payloads.",
-          "Cut cryptographic verification from 30ms to 3ms via compiler-level O3 optimization of the build pipeline, a 5× gain in block throughput.",
-          "Modified the mempool, propagation, and EVM internals to keep the network stable with much larger PQC signatures.",
+          "Built a Geth fork that swaps ECDSA for SLH-DSA post-quantum signatures. That meant rewriting the core/types transaction envelope for larger signature payloads.",
+          "Cut signature verification from 30 ms to 3 ms with O3 compiler settings, which increased block throughput fivefold.",
+          "Changed the mempool, propagation code, and EVM internals so the network could carry much larger PQC signatures.",
         ],
       },
     ],
@@ -277,7 +279,7 @@ export const experience: ExperienceEntry[] = [
     groups: [
       {
         bullets: [
-          "Industry mentor for a 3-credit university course - designed the syllabus and guided 50+ students through backend engineering and blockchain protocols.",
+          "Designed the syllabus for a three-credit university course and guided more than 50 students through backend engineering and blockchain protocols.",
           "Keynotes and workshops for 500+ attendees on EVM internals, consensus mechanisms, and Web3 infrastructure.",
         ],
       },

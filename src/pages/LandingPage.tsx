@@ -13,12 +13,13 @@ export default function LandingPage() {
       <section className="landing-hero">
         <p className="kicker">Engineer · Bangalore</p>
         <h1>
-          I build software where <em>correctness is not optional.</em>
+          I build things that still work when <em>the easy path ends.</em>
         </h1>
         <p className="lede">
-          I'm {identity.name}. My work runs across three disciplines that share
-          one instinct: build systems that stay correct under load,
-          adversaries, and ambiguity. Pick the thread you came for.
+          I'm {identity.name}. I work on AI products, Ethereum clients, and
+          backend systems. The common thread is simple. I like work where the
+          details matter and the software has to survive real use. I can learn
+          the workflow, build the product, and work through the systems underneath it.
         </p>
       </section>
 
@@ -39,7 +40,7 @@ export default function LandingPage() {
                 ))}
               </span>
             </span>
-            <span className="t-enter">enter →</span>
+            <span className="t-enter">read →</span>
           </Link>
         ))}
       </nav>
@@ -50,9 +51,6 @@ export default function LandingPage() {
         </span>
         <span className="contact-links" style={{ margin: 0 }}>
           <a href={`mailto:${identity.email}`}>email</a>
-          <a href={identity.github} target="_blank" rel="noreferrer">
-            github
-          </a>
           <a href={identity.linkedin} target="_blank" rel="noreferrer">
             linkedin
           </a>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Jeevan Siddharth</title>
+    <link>https://portfolio.jeevansid.tech/</link>
+    <description>Updates from Jeevan Siddharth on AI product deployment, Ethereum protocol work, and backend systems.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Sep 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>SupplyIQ and forward deployed engineering</title>
+      <link>https://portfolio.jeevansid.tech/fde</link>
+      <guid isPermaLink="true">https://portfolio.jeevansid.tech/fde</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0530</pubDate>
+      <description>Lead development of SupplyIQ at Vlinder, an LLM-powered B2B product that moved from proof of concept to production.</description>
+    </item>
+  </channel>
+</rss>

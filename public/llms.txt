@@ -1,0 +1,34 @@
+# Jeevan Siddharth
+
+> Portfolio of Jeevan Siddharth, an engineer in Bangalore, India. He works on production LLM products, Ethereum client code, and backend systems.
+
+## Start here
+
+- [Portfolio index](https://portfolio.jeevansid.tech/): short introduction and links to each track.
+- [Forward deployed engineering](https://portfolio.jeevansid.tech/fde): SupplyIQ, an LLM-powered B2B product built at Vlinder, plus Jeevan's approach to AI deployment.
+- [Blockchain engineering](https://portfolio.jeevansid.tech/blockchain): merged Ethereum client contributions, protocol work, and PQ-Eth2.
+- [Software engineering](https://portfolio.jeevansid.tech/software): backend and distributed-systems work.
+
+## Current work
+
+Jeevan leads the early development of [SupplyIQ](https://supplyiq.vlinder.io/) at Vlinder. SupplyIQ began as an LLM proof of concept and became a B2B product deployed around customer workflows. His work includes product implementation, customer-specific changes, guardrails, policy gates, and technical demos with enterprise prospects.
+
+## Background
+
+- Top 100 of roughly 1,400 all-time contributors to go-ethereum.
+- Merged work in go-ethereum, Lodestar, lodestar-z, and the eth-clients e2store format specifications.
+- Built backend systems with TypeScript, NestJS, Temporal, OAuth 2.0, RBAC, ABAC, DAG scheduling, and GraphQL.
+- Built a Geth fork with SLH-DSA post-quantum signatures.
+- Author of [PQ-Eth2](https://pq-eth2.jeevansid.tech/), notes on post-quantum migration in Ethereum consensus clients.
+
+## Contact
+
+- Email: jeevansiddusb@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jeevansiddharth/
+
+## Discovery files
+
+- Sitemap: https://portfolio.jeevansid.tech/sitemap.xml
+- Markdown sitemap: https://portfolio.jeevansid.tech/sitemap.md
+- Skills: https://portfolio.jeevansid.tech/skills.md
+- RSS: https://portfolio.jeevansid.tech/rss.xml

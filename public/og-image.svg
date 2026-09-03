@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Jeevan Siddharth</title>
+  <desc id="description">Forward deployed, protocol, and backend engineer</desc>
+  <rect width="1200" height="630" fill="#f7f4ee"/>
+  <rect x="72" y="72" width="8" height="486" fill="#7c5e18"/>
+  <text x="120" y="168" fill="#7c5e18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" letter-spacing="3">ENGINEER · BANGALORE</text>
+  <text x="120" y="280" fill="#1f1c17" font-family="Georgia, serif" font-size="76">Jeevan Siddharth</text>
+  <text x="120" y="365" fill="#56514a" font-family="Arial, sans-serif" font-size="33">Forward deployed engineering · Ethereum protocol · Backend systems</text>
+  <line x1="120" y1="440" x2="1080" y2="440" stroke="#c4bba9" stroke-width="2"/>
+  <text x="120" y="505" fill="#1f1c17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26">portfolio.jeevansid.tech</text>
+</svg>

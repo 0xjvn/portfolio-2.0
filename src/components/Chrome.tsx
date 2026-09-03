@@ -49,17 +49,13 @@ function Footer({ track }: { track: TrackId }) {
           <span className="index">§</span> Contact
         </h2>
         <p className="contact-copy">
-          Email is the fastest way to reach me. Open to protocol work,
-          backend systems, and conversations about deploying AI where it
-          actually earns its place.
+          Email is the best way to reach me. I am open to FDE, protocol, and
+          backend work.
         </p>
         <a className="big-link" href={`mailto:${identity.email}`}>
           {identity.email}
         </a>
         <div className="contact-links">
-          <a href={identity.github} target="_blank" rel="noreferrer">
-            github
-          </a>
           <a href={identity.linkedin} target="_blank" rel="noreferrer">
             linkedin
           </a>
