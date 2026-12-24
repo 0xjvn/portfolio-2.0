@@ -4,7 +4,7 @@
 
 - [Home](https://portfolio.jeevansid.tech/)
 - [Forward deployed engineering](https://portfolio.jeevansid.tech/fde)
-- [Blockchain engineering](https://portfolio.jeevansid.tech/blockchain)
+- [Protocol and post-quantum](https://portfolio.jeevansid.tech/blockchain)
 - [Software engineering](https://portfolio.jeevansid.tech/software)
 
 ## External work

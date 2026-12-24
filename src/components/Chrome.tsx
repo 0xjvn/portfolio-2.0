@@ -49,8 +49,8 @@ function Footer({ track }: { track: TrackId }) {
           <span className="index">§</span> Contact
         </h2>
         <p className="contact-copy">
-          Email is the best way to reach me. I am open to FDE, protocol, and
-          backend work.
+          Email is the best way to reach me. I'm looking for forward deployed
+          engineering roles.
         </p>
         <a className="big-link" href={`mailto:${identity.email}`}>
           {identity.email}

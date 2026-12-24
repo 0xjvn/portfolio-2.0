@@ -14,19 +14,19 @@ const siteUrl = "https://portfolio.jeevansid.tech";
 
 const pageMetadata: Record<string, { title: string; description: string }> = {
   "/": {
-    title: "Jeevan Siddharth | FDE, protocol, and backend engineer",
+    title: "Jeevan Siddharth | Software engineer, forward deployed AI",
     description:
-      "Jeevan Siddharth builds production LLM products, contributes to Ethereum clients, and engineers backend systems that recover from failure.",
+      "I build AI products for enterprise operations teams, and work on Ethereum clients and post-quantum security. Sole engineer on SupplyIQ at Vlinder.",
   },
   "/fde": {
     title: "Forward deployed engineering | Jeevan Siddharth",
     description:
-      "Lead developer of SupplyIQ at Vlinder. I take LLM products from proof of concept to customer-facing production systems.",
+      "Sole engineer on SupplyIQ at Vlinder: an LLM document product taken from proof of concept to a pilot with a global enterprise customer, adapted per customer through domain packs.",
   },
   "/blockchain": {
-    title: "Blockchain engineering | Jeevan Siddharth",
+    title: "Protocol and post-quantum | Jeevan Siddharth",
     description:
-      "Merged contributions to go-ethereum, Lodestar, lodestar-z, and e2store specifications, plus post-quantum Ethereum research.",
+      "Merged contributions to go-ethereum, Lodestar, lodestar-z, and e2store specifications, a post-quantum blockchain on mainnet, and post-quantum Ethereum research.",
   },
   "/software": {
     title: "Software engineering | Jeevan Siddharth",
