@@ -2,7 +2,7 @@
 
 ## Forward deployed engineering and AI products
 
-- LLM extraction pipelines from proof of concept to an enterprise pilot
+- LLM extraction pipelines from proof of concept to production
 - Domain packs: per-customer catalogues, schemas, rules and output templates on one shared core
 - Deterministic verification, with an LLM judge as the fallback
 - Structured outputs, eval sets, guardrails and OCR

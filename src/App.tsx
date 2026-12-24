@@ -21,7 +21,7 @@ const pageMetadata: Record<string, { title: string; description: string }> = {
   "/fde": {
     title: "Forward deployed engineering | Jeevan Siddharth",
     description:
-      "Sole engineer on SupplyIQ at Vlinder: an LLM document product taken from proof of concept to a pilot with a global enterprise customer, adapted per customer through domain packs.",
+      "Sole engineer on SupplyIQ at Vlinder: an LLM document product taken from proof of concept to production, adapted per customer through domain packs.",
   },
   "/blockchain": {
     title: "Protocol and post-quantum | Jeevan Siddharth",

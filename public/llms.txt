@@ -11,14 +11,14 @@
 
 ## Current work
 
-Jeevan is a Software Engineer at Vlinder and the sole engineer on [SupplyIQ](https://supplyiq.vlinder.io/). He built it from an LLM proof of concept to a pilot with a global enterprise customer. SupplyIQ turns messy supply-chain documents into checked, structured data. One shared extraction core is adapted to each customer through a domain pack, which resolves the customer's shorthand, aliases and internal codes into canonical values. Every value is anchored to its source text or cell and checked deterministically wherever possible, with an LLM judge as the fallback.
+Jeevan is a Software Engineer at Vlinder and the sole engineer on [SupplyIQ](https://supplyiq.vlinder.io/). He built it from an LLM proof of concept to production. SupplyIQ turns messy supply-chain documents into checked, structured data. One shared extraction core is adapted to each customer through a domain pack, which resolves the customer's shorthand, aliases and internal codes into canonical values. Every value is anchored to its source text or cell and checked deterministically wherever possible, with an LLM judge as the fallback.
 
 ## Background
 
 - Top 100 of roughly 1,400 all-time contributors to go-ethereum.
 - Merged work in go-ethereum, Lodestar, lodestar-z, and the eth-clients e2store format specifications.
 - Built a post-quantum blockchain with SLH-DSA signatures for a client; it reached mainnet.
-- Built Monarcha, a chain-agnostic blockchain orchestration engine, and the backend of a parametric insurance product on it.
+- Built a platform-agnostic chain integration pipeline across Ethereum, Polygon and LacChain.
 - Built backend systems with TypeScript, NestJS, Temporal, OAuth 2.0, RBAC, ABAC and DAG scheduling.
 - Author of [PQ-Eth2](https://pq-eth2.jeevansid.tech/), notes on post-quantum migration in Ethereum consensus clients.
 
