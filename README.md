@@ -38,7 +38,7 @@ Copy and data are split by track under [src/data/](src/data/):
 Pages live in [src/pages/](src/pages/); shared header/footer chrome is in
 [src/components/Chrome.tsx](src/components/Chrome.tsx). Each track carries its
 own accent color via a `data-track` attribute (see the top of
-[src/index.css](src/index.css)). Resume PDFs are in `public/`.
+[src/index.css](src/index.css)). The résumé PDF is in `public/`.
 
 ## Discovery files
 

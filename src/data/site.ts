@@ -55,13 +55,6 @@ export interface Track {
   secondary?: boolean;
 }
 
-/** One-line highlights under the landing hero. */
-export const proofStrip = [
-  "Sole engineer on SupplyIQ",
-  "Proof of concept to pilot with a global enterprise customer",
-  "Post-quantum chain on mainnet",
-  "Top 100 go-ethereum contributor",
-];
 
 /** The three doors on the landing page. Order here is the display order. */
 export const tracks: Track[] = [
@@ -100,16 +93,8 @@ export const tracks: Track[] = [
 
 export const resumes = [
   {
-    label: "Résumé - forward deployed engineering",
-    file: "/Jeevan_Siddharth_FDE_Resume.pdf",
-  },
-  {
-    label: "Résumé - protocol / blockchain",
-    file: "/Jeevan_Siddharth_BC_Resume.pdf",
-  },
-  {
-    label: "Résumé - backend / software",
-    file: "/Jeevan_Siddharth_SWE_Resume.pdf",
+    label: "Résumé",
+    file: "/Jeevan_Siddharth_R_Resume.pdf",
   },
 ];
 

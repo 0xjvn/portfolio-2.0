@@ -1,6 +1,6 @@
 /**
- * Software / backend track. Facts come from the SWE resume
- * (Jeevan_Siddharth_SWE_Resume.pdf). Nothing here is invented.
+ * Software / backend track. Facts come from the résumé
+ * (Jeevan_Siddharth_R_Resume.pdf). Nothing here is invented.
  */
 
 import type { ExperienceEntry } from "./site";

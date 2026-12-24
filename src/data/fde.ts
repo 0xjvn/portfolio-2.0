@@ -11,9 +11,9 @@ export const fdeIntro = {
   kicker: "Forward deployed engineering · SupplyIQ",
   headline: "I build AI products that hold up inside a real customer's workflow.",
   supplyIqLine: {
-    before: "At Vlinder my title is Software Engineer, and I'm the only engineer on ",
+    before: "I'm the only engineer on ",
     after:
-      ". I built it alone in about four months and took it from an LLM proof of concept to a pilot with a global enterprise customer.",
+      " at Vlinder. I built it alone in about four months and took it from an LLM proof of concept to a pilot with a global enterprise customer.",
   },
   lede: [
     "Calling a model was the easy part. The real work was fitting it to how the customer's team works and making it dependable enough to trust. Most of my time now goes into that forward deployed part: working with a customer's documents and people, learning how their team writes things down, and turning that into a domain pack on top of a shared engine.",
@@ -29,7 +29,7 @@ export const atAGlance: Fact[] = [
   {
     label: "Role",
     detail:
-      "Software Engineer by title, doing the forward deployed work end to end: architecture, backend, LLM pipeline, evals, deployment, and scoping and demos with enterprise teams in the US, Spain and Australia.",
+      "Sole engineer, end to end: architecture, backend, LLM pipeline, evals, deployment, and scoping and demos with enterprise teams in the US, Spain and Australia.",
   },
   {
     label: "Stage",

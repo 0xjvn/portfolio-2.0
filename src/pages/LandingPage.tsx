@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { identity, proofStrip, resumes, tracks } from "../data/site";
+import { identity, resumes, tracks } from "../data/site";
 
 export default function LandingPage() {
   const year = new Date().getFullYear();
@@ -32,11 +32,6 @@ export default function LandingPage() {
           top 100 go-ethereum contributors, and on post-quantum security. I
           built a post-quantum blockchain for a client that reached mainnet.
         </p>
-        <ul className="proof-strip" aria-label="Highlights">
-          {proofStrip.map((p) => (
-            <li key={p}>{p}</li>
-          ))}
-        </ul>
       </section>
 
       <nav className="tracks" aria-label="Choose a track">
@@ -77,7 +72,7 @@ export default function LandingPage() {
           </a>
           {resumes.map((r) => (
             <a key={r.file} href={r.file} target="_blank" rel="noreferrer">
-              {r.label.toLowerCase().replace("résumé - ", "cv · ")}
+              {r.label.toLowerCase()}
             </a>
           ))}
         </span>
