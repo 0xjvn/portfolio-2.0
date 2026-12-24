@@ -86,8 +86,7 @@ export const tracks: Track[] = [
     discipline: "Backend & distributed systems",
     blurb:
       "The backend pieces that tend to become painful later: workflows, access control, and systems that need to recover after failure.",
-    nav: "Backend",
-    hidden: true,
+    nav: "Software",
   },
 ];
 
