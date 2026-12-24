@@ -100,7 +100,7 @@ export const resumes = [
 export const pqEth2 = {
   title: "PQ-Eth2",
   url: "https://pq-eth2.jeevansid.tech/",
-  line: "Notes on implementing the post-quantum public-key registry in Ethereum consensus clients. It follows the relevant Lean Ethereum work and changes as the research does.",
+  line: "Book-length notes on adding a post-quantum public-key registry to Ethereum consensus clients, written alongside the Lean Ethereum research. Kept as a reference.",
 };
 
 export const contributions: RepoContribution[] = [
@@ -223,12 +223,11 @@ export const experience: ExperienceEntry[] = [
     role: "Open source contributor",
     period: "2025–present",
     location: "Remote",
-    summary:
-      "Top 100 of roughly 1,400 all-time go-ethereum contributors. Geth is Ethereum's primary execution client.",
+    summary: "10+ merged pull requests to go-ethereum, Ethereum's primary execution client.",
     groups: [
       {
         bullets: [
-          "Merged work in four repositories on either side of Ethereum's merge boundary. They are go-ethereum, Lodestar, lodestar-z, and the e2store format specs.",
+          "Merged work in four repositories across the execution and consensus layers: go-ethereum, Lodestar, lodestar-z, and the e2store format specs.",
           "Recent work has focused on era files and history expiry. That includes .ere support in Geth, Prague pruning points for Hoodi, and matching fixes in Lodestar and the spec.",
           "I implemented EIP-7954, which raises the contract-size limit, against execution-specs tests. I also drafted EIP-8141 to understand the client-side cost of native account abstraction.",
         ],
@@ -288,7 +287,7 @@ export const skills: { label: string; items: string }[] = [
   {
     label: "Backend",
     items:
-      "TypeScript · NestJS · Temporal.io · GraphQL · MongoDB · TypeORM · hexagonal architecture · OAuth 2.0 / PKCE · RBAC & ABAC",
+      "TypeScript · NestJS · Temporal.io · GraphQL · PostgreSQL · MongoDB · TypeORM · hexagonal architecture · OAuth 2.0 / PKCE · RBAC & ABAC",
   },
   {
     label: "Elsewhere",

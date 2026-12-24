@@ -7,7 +7,15 @@ export default function LandingPage() {
     <div className="page">
       <div className="landing-masthead">
         <span className="name">{identity.name}</span>
-        <span>{identity.location}</span>
+        <span className="contact-links" style={{ margin: 0 }}>
+          <span>{identity.location}</span>
+          <a href={`mailto:${identity.email}`}>email</a>
+          {resumes.map((r) => (
+            <a key={r.file} href={r.file} target="_blank" rel="noreferrer">
+              {r.label.toLowerCase()}
+            </a>
+          ))}
+        </span>
       </div>
 
       <section className="landing-hero">
@@ -17,7 +25,7 @@ export default function LandingPage() {
           <em>inside the customer's workflow.</em>
         </h1>
         <p className="lede">
-          I'm {identity.name}. I'm the engineer behind{" "}
+          I'm {identity.name}. I'm the sole engineer on{" "}
           <a href="https://supplyiq.vlinder.io/" target="_blank" rel="noreferrer">
             SupplyIQ
           </a>{" "}
@@ -28,8 +36,8 @@ export default function LandingPage() {
         </p>
         <p className="lede">
           Alongside that, I work on Ethereum's core clients, where I'm in the top 100 go-ethereum
-          contributors, and on post-quantum security. I built a post-quantum blockchain for a client
-          that reached mainnet.
+          contributors, and on post-quantum security. For a client, I built a post-quantum
+          blockchain that is now on mainnet.
         </p>
       </section>
 
