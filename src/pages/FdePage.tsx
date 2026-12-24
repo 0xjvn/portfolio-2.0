@@ -1,12 +1,29 @@
+import { Link } from "react-router-dom";
 import Chrome from "../components/Chrome";
 import {
-  bothSides,
-  building,
+  atAGlance,
+  domainPacks,
+  earlierWork,
   fdeIntro,
-  jobParts,
+  fdeToolbox,
+  protocolDepth,
   supplyIq,
-  thesis,
+  type Fact,
 } from "../data/fde";
+import { education, recognition } from "../data/site";
+
+function FactRows({ facts }: { facts: Fact[] }) {
+  return (
+    <>
+      {facts.map((item) => (
+        <div key={item.label} style={{ display: "contents" }}>
+          <dt>{item.label}</dt>
+          <dd>{item.detail}</dd>
+        </div>
+      ))}
+    </>
+  );
+}
 
 export default function FdePage() {
   return (
@@ -30,86 +47,123 @@ export default function FdePage() {
 
       <section className="section">
         <h2 className="section-label">
-          <span className="index">01</span> {supplyIq.label}
+          <span className="index">01</span> At a glance
+        </h2>
+        <dl className="fact-grid">
+          <FactRows facts={atAGlance} />
+        </dl>
+      </section>
+
+      <section className="section" id="supplyiq">
+        <h2 className="section-label">
+          <span className="index">02</span> {supplyIq.label}
         </h2>
         <div className="case-study">
-          <h3>{supplyIq.heading}</h3>
-          {supplyIq.body.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-          <dl className="fact-grid case-study-proof">
-            {supplyIq.proof.map((item) => (
-              <div key={item.label} style={{ display: "contents" }}>
-                <dt>{item.label}</dt>
-                <dd>{item.detail}</dd>
-              </div>
-            ))}
+          <h3>
+            <a href={supplyIq.url} target="_blank" rel="noreferrer">
+              {supplyIq.heading}
+            </a>
+          </h3>
+          <p>{supplyIq.problem}</p>
+          <p className="xp-group-heading">What I built</p>
+          <div className="xp-entry">
+            <ul>
+              {supplyIq.built.map((b) => (
+                <li key={b}>{b}</li>
+              ))}
+            </ul>
+          </div>
+          <p className="xp-group-heading case-study-subhead">Decisions that mattered</p>
+          <dl className="fact-grid">
+            <FactRows facts={supplyIq.decisions} />
           </dl>
         </div>
       </section>
 
-      <section className="section">
+      <section className="section" id="domain-packs">
         <h2 className="section-label">
-          <span className="index">02</span> The thesis
-        </h2>
-        {thesis.map((block) => (
-          <div className="prose-block" key={block.heading}>
-            <h3>{block.heading}</h3>
-            {block.body.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </div>
-        ))}
-      </section>
-
-      <section className="section">
-        <h2 className="section-label">
-          <span className="index">03</span> What the work actually is
-        </h2>
-        <p className="lead-line">
-          The workflow, broken down. The middle part is where most people underinvest.
-        </p>
-        <div className="parts">
-          {jobParts.map((part) => (
-            <div className="part" key={part.label}>
-              <span className="p-num">{part.label}</span>
-              <div>
-                <h4>{part.title}</h4>
-                <p>{part.body}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="section">
-        <h2 className="section-label">
-          <span className="index">04</span> {bothSides.heading}
+          <span className="index">03</span> {domainPacks.label}
         </h2>
         <div className="prose-block">
-          {bothSides.body.map((p) => (
+          <h3>{domainPacks.heading}</h3>
+          {domainPacks.body.map((p) => (
             <p key={p}>{p}</p>
           ))}
         </div>
-      </section>
-
-      <section className="section">
-        <h2 className="section-label">
-          <span className="index">05</span> {building.heading}
-        </h2>
-        <p className="lead-line">{building.intro}</p>
+        <p className="xp-group-heading case-study-subhead">How a new pack gets built</p>
         <div className="parts">
-          {building.weeks.map((w) => (
-            <div className="part" key={w.week}>
-              <span className="p-num">{w.week}</span>
+          {domainPacks.steps.map((step, i) => (
+            <div className="part" key={step.title}>
+              <span className="p-num">{String(i + 1).padStart(2, "0")}</span>
               <div>
-                <p className="p-week">Phase {w.week}</p>
-                <h4>{w.title}</h4>
-                <p>{w.detail}</p>
+                <h4>{step.title}</h4>
+                <p>{step.detail}</p>
               </div>
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="section" id="earlier">
+        <h2 className="section-label">
+          <span className="index">04</span> {earlierWork.label}
+        </h2>
+        <p className="lead-line">{earlierWork.intro}</p>
+        <dl className="fact-grid">
+          <FactRows facts={earlierWork.items} />
+        </dl>
+      </section>
+
+      <section className="section">
+        <h2 className="section-label">
+          <span className="index">05</span> {protocolDepth.heading}
+        </h2>
+        <div className="callout">
+          {protocolDepth.body.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </div>
+        <p style={{ marginTop: "1.25rem", marginBottom: 0 }}>
+          <Link className="inline-link" to="/blockchain">
+            Protocol and post-quantum work →
+          </Link>
+        </p>
+      </section>
+
+      <section className="section">
+        <h2 className="section-label">
+          <span className="index">06</span> Toolbox &amp; background
+        </h2>
+        <dl className="fact-grid">
+          <FactRows facts={fdeToolbox} />
+          <div style={{ display: "contents" }}>
+            <dt>Education</dt>
+            <dd>
+              <span className="primary">{education.degree}</span>,{" "}
+              {education.school}, {education.period}. {education.detail}.
+            </dd>
+          </div>
+          <div style={{ display: "contents" }}>
+            <dt>Recognition</dt>
+            <dd>
+              {recognition.map((r, i) => (
+                <span key={r.title}>
+                  {i > 0 && <br />}
+                  <span className="primary">
+                    {r.url ? (
+                      <a href={r.url} target="_blank" rel="noreferrer">
+                        {r.title}
+                      </a>
+                    ) : (
+                      r.title
+                    )}
+                  </span>{" "}
+                  - {r.detail}
+                </span>
+              ))}
+            </dd>
+          </div>
+        </dl>
       </section>
     </Chrome>
   );

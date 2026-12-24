@@ -32,7 +32,7 @@ export interface ExperienceEntry {
 
 export const identity = {
   name: "Jeevan Siddharth",
-  role: "Engineer working across AI products, protocol, and backend systems",
+  role: "Software engineer · Ethereum clients and post-quantum security",
   location: "Bangalore, India",
   email: "jeevansiddusb@gmail.com",
   linkedin: "https://www.linkedin.com/in/jeevansiddharth/",
@@ -51,7 +51,17 @@ export interface Track {
   blurb: string;
   proof: string[];
   status?: string;
+  /** Rendered smaller on the landing page, below the two main tracks. */
+  secondary?: boolean;
 }
+
+/** One-line highlights under the landing hero. */
+export const proofStrip = [
+  "Sole engineer on SupplyIQ",
+  "Proof of concept to pilot with a global enterprise customer",
+  "Post-quantum chain on mainnet",
+  "Top 100 go-ethereum contributor",
+];
 
 /** The three doors on the landing page. Order here is the display order. */
 export const tracks: Track[] = [
@@ -60,20 +70,20 @@ export const tracks: Track[] = [
     index: "01",
     path: "/fde",
     name: "Forward Deployed Engineering",
-    discipline: "AI deployment & customer systems",
+    discipline: "AI products & customer deployment",
     blurb:
-      "I build LLM products around the work customers already do, then stay close enough to the deployment to make them hold up.",
-    proof: ["SupplyIQ · lead developer", "production LLM systems", "enterprise demos"],
+      "SupplyIQ, the LLM document product I built alone, and the domain packs that adapt one shared engine to each customer.",
+    proof: ["SupplyIQ · sole engineer", "95%+ accuracy", "2 to 4 weeks per customer"],
   },
   {
     id: "blockchain",
     index: "02",
     path: "/blockchain",
-    name: "Blockchain Engineering",
-    discipline: "Ethereum core & protocol",
+    name: "Protocol & Post-Quantum",
+    discipline: "Ethereum core & post-quantum security",
     blurb:
-      "I contribute to Ethereum clients on the execution and consensus sides. I also write about post-quantum migration for consensus clients.",
-    proof: ["go-ethereum · top 100", "Lodestar · lodestar-z", "PQ-Eth2 author"],
+      "Merged work in Ethereum's execution and consensus clients, a post-quantum chain built for a client, and notes on post-quantum migration for consensus clients.",
+    proof: ["go-ethereum · top 100", "post-quantum chain on mainnet", "PQ-Eth2 author"],
   },
   {
     id: "software",
@@ -82,8 +92,9 @@ export const tracks: Track[] = [
     name: "Software Engineering",
     discipline: "Backend & distributed systems",
     blurb:
-      "I build the backend pieces that tend to become painful later: workflows, access control, and systems that need to recover after failure.",
+      "The backend pieces that tend to become painful later: workflows, access control, and systems that need to recover after failure.",
     proof: ["NestJS · Temporal", "hexagonal architecture", "0-to-1 systems"],
+    secondary: true,
   },
 ];
 
@@ -247,26 +258,30 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    org: "Vlinder",
-    role: "Blockchain core & backend engineer",
+    org: "Vlinder Labs",
+    role: "Software Engineer",
     period: "2023 - present",
     location: "Bangalore, India",
     groups: [
       {
-        heading: "Backend systems",
+        heading: "Protocol engineering",
         bullets: [
-          "Built a modular NestJS backend with business logic, persistence, and transport kept apart.",
-          "Use Temporal for long-running workflows that resume after failures. I also built an onboarding module that other teams can configure without rewriting it.",
-          "Built a planning engine with DAGs and the critical path method to calculate schedules from task dependencies.",
-          "Own authentication and authorization. That includes OAuth 2.0 with PKCE, JWT-based SSO, and RBAC and ABAC policies.",
+          "Built a post-quantum blockchain for a client, swapping ECDSA for SLH-DSA signatures and reworking the transaction format, mempool and propagation to carry much larger signatures.",
+          "Cut signature verification from 30 ms to 3 ms with O3 compiler settings, which raised block throughput fivefold. The chain reached mainnet after 200K+ testnet transactions in two months.",
         ],
       },
       {
-        heading: "Protocol engineering",
+        heading: "Blockchain infrastructure",
         bullets: [
-          "Built a Geth fork that swaps ECDSA for SLH-DSA post-quantum signatures. That meant rewriting the core/types transaction envelope for larger signature payloads.",
-          "Cut signature verification from 30 ms to 3 ms with O3 compiler settings, which increased block throughput fivefold.",
-          "Changed the mempool, propagation code, and EVM internals so the network could carry much larger PQC signatures.",
+          "Built Monarcha, a chain-agnostic blockchain orchestration engine (Ethereum, Polygon, LacChain) as microservices: a transaction core, a queue-based broadcaster, a deduplicating block listener and a safety net that recovers stuck transactions.",
+          "Built the backend and blockchain side of a parametric insurance product on Monarcha, with over $2M in policies recorded on chain.",
+        ],
+      },
+      {
+        heading: "Backend systems",
+        bullets: [
+          "Built a modular NestJS backend in hexagonal architecture, Temporal.io durable workflows for long-running jobs, and a planning engine using DAGs and the critical path method.",
+          "Own authentication and authorization. That includes OAuth 2.0 with PKCE, JWT-based SSO, and RBAC and ABAC policies.",
         ],
       },
     ],
@@ -279,8 +294,8 @@ export const experience: ExperienceEntry[] = [
     groups: [
       {
         bullets: [
-          "Designed the syllabus for a three-credit university course and guided more than 50 students through backend engineering and blockchain protocols.",
-          "Keynotes and workshops for 500+ attendees on EVM internals, consensus mechanisms, and Web3 infrastructure.",
+          "Designed a three-credit university course for 100+ students and personally mentored 50+ students in backend engineering and Web3.",
+          "Spoke on consensus and distributed systems to 500+ attendees at regional tech summits.",
         ],
       },
     ],

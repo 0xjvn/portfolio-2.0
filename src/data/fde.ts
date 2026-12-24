@@ -1,141 +1,159 @@
 /**
  * Forward Deployed Engineering track.
  *
- * This page is grounded in SupplyIQ, the LLM-powered B2B product I lead at
- * Vlinder. It describes work I have done while staying precise about the
- * environments and infrastructure I have not yet operated.
+ * Grounded in SupplyIQ, the LLM document intelligence product I build at
+ * Vlinder, plus earlier production work there. Kept at the same level of
+ * detail as the résumé: components and how they connect, no internals, and
+ * no customer names.
  */
 
 export const fdeIntro = {
-  kicker: "Forward Deployed Engineering · AI product & deployment",
-  headline: "Turn an AI proof of concept into a product people can use.",
+  kicker: "Forward deployed engineering · SupplyIQ",
+  headline: "I build AI products that hold up inside a real customer's workflow.",
   supplyIqLine: {
-    before: "I lead development of ",
+    before: "At Vlinder my title is Software Engineer, and I'm the only engineer on ",
     after:
-      " at Vlinder. It began as an LLM proof of concept and became a product we deploy for B2B customers. Calling a model was the easy part. The real work was fitting it to a customer's workflow and making it dependable enough to use.",
+      ". I built it alone in about four months and took it from an LLM proof of concept to a pilot with a global enterprise customer.",
   },
   lede: [
-    "I build the product, adapt it for customer needs, and run technical demos with enterprise prospects. I want to keep doing work that stays this close to the user and the code.",
+    "Calling a model was the easy part. The real work was fitting it to how the customer's team works and making it dependable enough to trust. Most of my time now goes into that forward deployed part: working with a customer's documents and people, learning how their team writes things down, and turning that into a domain pack on top of a shared engine.",
   ],
 };
 
-export const supplyIq = {
-  label: "Current work · Vlinder",
-  heading: "SupplyIQ, from POC to production",
-  url: "https://supplyiq.vlinder.io/",
-  body: [
-    "I led the early build, taking an LLM-powered idea from zero to a production platform. That meant more than implementation. I had to deal with deployment, guardrails, policy gates, and the ordinary ways software fails once people rely on it.",
-    "The product changes for each customer's workflow. I work directly in that loop. I hear the requirement, build the change, demo it to prospective B2B customers, and use what I learn to make the product better for the next deployment.",
-  ],
-  proof: [
-    {
-      label: "Product ownership",
-      detail: "Led the early 0-to-1 build and carried the product past the proof of concept stage into production.",
-    },
-    {
-      label: "Production AI",
-      detail: "Built guardrails and policy gates into the product so customers can use it for real work, not only a demo.",
-    },
-    {
-      label: "Customer deployment",
-      detail: "Customize the platform for B2B customer needs and run technical demos with enterprise prospects across the US, Spain, Australia, and beyond.",
-    },
-    {
-      label: "Commercial fluency",
-      detail: "Explain the technical case to prospects and help move an initial demo toward adoption.",
-    },
-  ],
-};
-
-export interface FdeBlock {
-  heading: string;
-  body: string[];
-}
-
-export const thesis: FdeBlock[] = [
-  {
-    heading: "Intelligence is commoditizing",
-    body: [
-      "Everyone can call the same models. That does not mean everyone has a useful product. The difference is whether it fits the work and still earns trust after the demo ends.",
-      "A pilot often fails because nobody shaped it around the real workflow. Customization is the deployment work, not a final polish.",
-    ],
-  },
-  {
-    heading: "The best system is a combination",
-    body: [
-      "An agent should not do everything. Use normal software when rules and inputs are predictable. Use an agent when the goal is clear but the route changes. Keep a person in charge when the decision is ambiguous or hard to undo.",
-      "Choosing between those options is a big part of the job.",
-    ],
-  },
-];
-
-export interface JobPart {
+export interface Fact {
   label: string;
-  title: string;
-  body: string;
-}
-
-export const jobParts: JobPart[] = [
-  {
-    label: "01",
-    title: "Audit",
-    body: "Find the workflow worth rebuilding. Follow the work as people actually do it. Then decide what belongs in normal software, what needs an agent, and what a person should keep owning.",
-  },
-  {
-    label: "02",
-    title: "Evals",
-    body: "Treat non-determinism as something to measure. If nine of fifty runs fail, find the cause. It may be missing data, the wrong record, or a bad tool call. Fix it and run the test again. This is where the work gets real.",
-  },
-  {
-    label: "03",
-    title: "Deployment",
-    body: "Make it work inside the business. Integrate with what already exists. Test against the company's real setup. Give the system more autonomy only after it earns trust, then keep an eye on the metrics and the failure cases.",
-  },
-];
-
-export const bothSides = {
-  heading: "Business and engineering",
-  body: [
-    "An FDE has to understand the business well enough to write the software it needs.",
-    "That means workflows, cost, incentives, risk, adoption, and internal politics. It also means models, systems, APIs, data, code, and reliability.",
-    "The goal is to choose the right model for the task. That starts with learning one provider properly, not pretending every model is interchangeable.",
-  ],
-};
-
-export interface BuildWeek {
-  week: string;
-  title: string;
   detail: string;
 }
 
-export const building = {
-  heading: "How I work",
-  intro:
-    "This is how I approach a workflow that is worth automating.",
-  weeks: [
+export const atAGlance: Fact[] = [
+  {
+    label: "Role",
+    detail:
+      "Software Engineer by title, doing the forward deployed work end to end: architecture, backend, LLM pipeline, evals, deployment, and scoping and demos with enterprise teams in the US, Spain and Australia.",
+  },
+  {
+    label: "Stage",
+    detail:
+      "In a pilot with a global enterprise customer, and used inside one of Vlinder's own products.",
+  },
+  {
+    label: "Accuracy",
+    detail: "95%+ on real customer documents, including handwritten pages.",
+  },
+  {
+    label: "New customer",
+    detail: "2 to 4 weeks from a customer's first documents to a working domain pack.",
+  },
+  {
+    label: "Inputs",
+    detail: "Photos, scans, PDFs and Excel files, in several languages.",
+  },
+  {
+    label: "Delivery",
+    detail: "Microsoft Marketplace or the customer's own Azure tenant.",
+  },
+];
+
+export const supplyIq = {
+  label: "Case study · SupplyIQ",
+  heading: "SupplyIQ, from proof of concept to pilot",
+  url: "https://supplyiq.vlinder.io/",
+  problem:
+    "Operations teams run on documents nobody designed for software: handwritten receiving notes, multilingual spreadsheets, scanned reports and invoices. Generic OCR and LLM tools read the words but not what the team means, and they guess when a field is missing. For a team that feeds this data into an ERP, one confident wrong value costs more than a blank one.",
+  built: [
+    "An extraction pipeline that turns each document into structured records, with every value anchored to the text or cell it came from.",
+    "Deterministic checks on every value wherever a check is possible: is the quoted text really in the document, is the number in that quote or cell, and do the rows add up to the total. An LLM judge is the fallback, used only where no deterministic check exists.",
+    "Exception handling that sends contradictions to a person, such as a total that doesn't match the line items, instead of fixing them silently.",
+    "A \"blank over guessed\" rule: if the document doesn't state a field, the field stays empty.",
+    "Domain rules that turn a team's shorthand into the values the customer's systems expect.",
+    "Audit-ready export, with provenance on every value, and role-based access for uploaders, reviewers and admins.",
+  ],
+  decisions: [
     {
-      week: "01",
-      title: "Close one real loop",
-      detail:
-        "Learn the target domain well enough to build an agent that completes one end-to-end task. Log what it does. Leave an audit trail.",
+      label: "AI application, not agent",
+      detail: "Code decides every next step. The model reads; it never chooses what happens.",
     },
     {
-      week: "02",
-      title: "Handle the unhappy path",
+      label: "Deterministic first",
       detail:
-        "Constrain outputs with a JSON schema. List the failure modes and handle them. Most of the value lives in the unhappy path.",
+        "Wherever a check can be written in code, code does it: it costs nothing, gives the same answer every time, and compares against the document's own text. An LLM judge is the second line.",
     },
     {
-      week: "03",
-      title: "Measure the cost and quality",
+      label: "Traceable or blank",
+      detail: "A value that can't be traced to its source is never shown as verified, in any domain pack.",
+    },
+  ] as Fact[],
+};
+
+export const domainPacks = {
+  label: "Case study · Domain packs",
+  heading: "One engine, a different domain for every customer",
+  body: [
+    "Turning a document into structured data is the easy part: any good LLM can copy the words off a page. The value is in what those words mean. Every industry, company and team writes in its own shorthand, product names and abbreviations. Copy them word for word into an ERP and the downstream system breaks.",
+    "So SupplyIQ has two layers. One extraction core is the same for every customer. Each customer gets a domain pack on top: a governed product catalogue that resolves shorthand, aliases and internal codes into canonical values, plus the schema, rules and output template their systems need. A new customer is a new pack, not a new product.",
+  ],
+  steps: [
+    { title: "Start from real documents", detail: "A small set of the customer's own paperwork." },
+    { title: "Map their language", detail: "Their vocabulary, their product names, and the fields their systems need." },
+    { title: "Agree the rules", detail: "Validation rules and exception cases, written with their team." },
+    { title: "Measure before going live", detail: "A test set built from their documents, scored before the pack ships." },
+    { title: "Feed the core", detail: "Watch the exception queue, and move fixes that keep repeating into the shared engine." },
+  ],
+};
+
+export const earlierWork = {
+  label: "Earlier at Vlinder",
+  intro: "Before SupplyIQ, I shipped production systems where real users and real money were on the line.",
+  items: [
+    {
+      label: "Monarcha",
       detail:
-        "Add retries and a golden dataset for evals. Use cheaper models when they do the job. Track time saved, cost, revenue, and risk.",
+        "A chain-agnostic blockchain orchestration engine, built as microservices so Vlinder's products never touch a blockchain directly. A transaction core prepares and signs transactions, a queue-based broadcaster sends them, a block listener picks up relevant events without processing them twice, and a safety net recovers transactions that get stuck. It works across Ethereum, Polygon and LacChain.",
     },
     {
-      week: "04",
-      title: "Make the case for it",
+      label: "Parametric insurance",
       detail:
-        "Explain the pain point, why AI belongs there, the architecture, the accuracy, and the economics. If the numbers do not support it, it should not ship.",
+        "The backend and blockchain side of an insurance product built on Monarcha, with over $2M in policies recorded on chain.",
     },
-  ] as BuildWeek[],
+    {
+      label: "Post-quantum chain",
+      detail:
+        "A blockchain with SLH-DSA post-quantum signatures, built for a client. Signature verification went from 30 ms to 3 ms, and it reached mainnet after 200K+ testnet transactions in two months.",
+    },
+    {
+      label: "Backend architecture",
+      detail:
+        "A modular NestJS backend in hexagonal architecture, Temporal.io durable workflows for long-running jobs that survive failures, and a project-planning engine built on DAGs and the critical path method.",
+    },
+  ] as Fact[],
+};
+
+export const fdeToolbox: Fact[] = [
+  {
+    label: "AI",
+    detail:
+      "LLM extraction pipelines · structured outputs · eval sets · guardrails · deterministic verification with an LLM judge as the fallback · OCR · model-agnostic routing · agent-driven development",
+  },
+  {
+    label: "Engineering",
+    detail:
+      "TypeScript · Go · Node.js · NestJS · PostgreSQL · Temporal.io · microservices · queues · hexagonal architecture",
+  },
+  {
+    label: "Deployment",
+    detail: "Microsoft Marketplace and customer Azure tenants · OAuth 2.0 with PKCE · SSO · RBAC and ABAC",
+  },
+  {
+    label: "Teaching",
+    detail:
+      "Designed a 3-credit university course for 100+ students · mentored 50+ students · talks on distributed systems to 500+ attendees",
+  },
+];
+
+export const protocolDepth = {
+  heading: "Protocol and post-quantum depth",
+  body: [
+    "I'm in the top 100 go-ethereum contributors, with merged work across Geth, Lodestar, lodestar-z and the e2store spec. I also write PQ-Eth2, notes on post-quantum migration for consensus clients.",
+    "For forward deployed work, this means I can go below the API when a customer's integration touches crypto rails, down to the client and the transaction.",
+  ],
 };

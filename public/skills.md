@@ -2,11 +2,12 @@
 
 ## Forward deployed engineering and AI products
 
-- LLM product development from proof of concept through production deployment
-- Customer-specific product changes and workflow mapping
-- Guardrails, policy gates, structured outputs, evals, retries, and audit trails
-- Technical product demos for B2B and enterprise prospects
-- Turning repeat customer requirements into reusable product features
+- LLM extraction pipelines from proof of concept to an enterprise pilot
+- Domain packs: per-customer catalogues, schemas, rules and output templates on one shared core
+- Deterministic verification, with an LLM judge as the fallback
+- Structured outputs, eval sets, guardrails and OCR
+- Customer discovery, scoping and technical demos with enterprise teams
+- Agent-driven development
 
 ## Blockchain and protocol engineering
 
@@ -14,15 +15,17 @@
 - EVM, devp2p, execution APIs, era files, e2store, and EIP implementation
 - Ethereum execution and consensus client contributions
 - Post-quantum cryptography and SLH-DSA integration
+- Chain-agnostic blockchain infrastructure (Ethereum, Polygon, LacChain)
 
 ## Backend and distributed systems
 
-- TypeScript, NestJS, GraphQL, MongoDB, and TypeORM
+- TypeScript, Node.js, NestJS and PostgreSQL
 - Hexagonal architecture and ports and adapters
-- Temporal durable workflows and failure recovery
+- Temporal durable workflows, microservices and queues
 - OAuth 2.0 with PKCE, JWT SSO, RBAC, and ABAC
 - Directed acyclic graph scheduling and the critical path method
+- Azure deployment, including Microsoft Marketplace
 
 ## Languages and tools
 
-TypeScript, Go, Solidity, React, Hardhat, Mocha, Chai, NestJS, Temporal, GraphQL, MongoDB, and TypeORM.
+TypeScript, Go, Solidity, React, NestJS, Temporal, PostgreSQL, Hardhat, Mocha and Chai.

@@ -33,7 +33,7 @@ export const softwareWork: ExperienceEntry = {
       heading: "Reliability, security & performance",
       bullets: [
         "Own the authentication and authorization path. That includes OAuth 2.0 with PKCE, JWT-based SSO, and RBAC and ABAC policies across services.",
-        "Built a distributed-systems fork with SLH-DSA post-quantum signatures and rewrote the payload format to carry them.",
+        "Built a post-quantum blockchain for a client with SLH-DSA signatures and rewrote the payload format to carry them. It reached mainnet.",
         "Cut cryptographic verification from 30 ms to 3 ms with O3 compiler settings. Throughput increased fivefold.",
         "Use AI assistants for repetitive development work, then spend the saved time on decisions that still need judgment.",
       ],
@@ -47,7 +47,7 @@ export const softwareProtocolHighlight = {
     "I am in the top 100 go-ethereum contributors. Geth runs a globally distributed network that secures more than $300B in assets.",
     "I added state-transition logic to the core codebase and added metadata to RPC APIs. The EIP-7954 work passed the execution-specs state tests. See PR #33832 and PR #33709.",
   ],
-  link: { label: "See the full protocol work", to: "/blockchain" },
+  link: { label: "See the protocol and post-quantum work", to: "/blockchain" },
 };
 
 export const softwareSkills: { label: string; items: string }[] = [
@@ -66,7 +66,7 @@ export const softwareSkills: { label: string; items: string }[] = [
       "durable workflows · fault tolerance · OAuth 2.0 / PKCE · JWT SSO · RBAC & ABAC · DAG / CPM scheduling",
   },
   {
-    label: "Testing",
+    label: "Testing & frontend",
     items: "Mocha · Chai · Hardhat · React",
   },
 ];
