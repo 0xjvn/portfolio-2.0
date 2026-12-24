@@ -22,18 +22,28 @@ function TrackHeader({ track }: { track: TrackId }) {
   return (
     <header className="track-header">
       <Link className="home" to="/">
-        <span className="arrow">←</span>index
+        <span className="arrow" aria-hidden="true">
+          ←{" "}
+        </span>
+        Home
       </Link>
       <nav className="track-switch" aria-label="Tracks">
-        {tracks.map((t) => (
-          <Link
-            key={t.id}
-            to={t.path}
-            className={t.id === track ? "active" : undefined}
-            aria-current={t.id === track ? "page" : undefined}
-          >
-            {t.id}
-          </Link>
+        {tracks
+          .filter((t) => !t.hidden)
+          .map((t) => (
+            <Link
+              key={t.id}
+              to={t.path}
+              className={t.id === track ? "active" : undefined}
+              aria-current={t.id === track ? "page" : undefined}
+            >
+              {t.nav}
+            </Link>
+          ))}
+        {resumes.map((r) => (
+          <a key={r.file} href={r.file} target="_blank" rel="noreferrer">
+            {r.label}
+          </a>
         ))}
       </nav>
     </header>
@@ -48,10 +58,7 @@ function Footer({ track }: { track: TrackId }) {
         <h2 className="section-label">
           <span className="index">§</span> Contact
         </h2>
-        <p className="contact-copy">
-          Email is the best way to reach me. I'm looking for forward deployed
-          engineering roles.
-        </p>
+        <p className="contact-copy">Email is the best way to reach me.</p>
         <a className="big-link" href={`mailto:${identity.email}`}>
           {identity.email}
         </a>
@@ -74,12 +81,12 @@ function Footer({ track }: { track: TrackId }) {
           © {year} {identity.name} · Bangalore
         </span>
         <nav className="track-switch" aria-label="Tracks">
-          <Link to="/">index</Link>
+          <Link to="/">Home</Link>
           {tracks
-            .filter((t) => t.id !== track)
+            .filter((t) => t.id !== track && !t.hidden)
             .map((t) => (
               <Link key={t.id} to={t.path}>
-                {t.id}
+                {t.nav}
               </Link>
             ))}
         </nav>

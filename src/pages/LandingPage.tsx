@@ -11,7 +11,7 @@ export default function LandingPage() {
       </div>
 
       <section className="landing-hero">
-        <p className="kicker">Software engineer · Forward deployed work · Bangalore</p>
+        <p className="kicker">Software engineer · AI products · Ethereum</p>
         <h1>
           I take AI products from proof of concept to production,{" "}
           <em>inside the customer's workflow.</em>
@@ -21,44 +21,35 @@ export default function LandingPage() {
           <a href="https://supplyiq.vlinder.io/" target="_blank" rel="noreferrer">
             SupplyIQ
           </a>{" "}
-          at Vlinder, which turns messy supply-chain documents, from
-          handwritten notebooks to scanned invoices, into checked, structured
-          data. I built it end to end, and I adapt it for each customer through
-          domain packs that teach a shared engine how that customer's business
+          at Vlinder, which turns messy supply-chain documents, from handwritten notebooks to
+          scanned invoices, into checked, structured data. I built it end to end, and I adapt it for
+          each customer through domain packs that teach a shared engine how that customer's business
           works.
         </p>
         <p className="lede">
-          Alongside that, I work on Ethereum's core clients, where I'm in the
-          top 100 go-ethereum contributors, and on post-quantum security. I
-          built a post-quantum blockchain for a client that reached mainnet.
+          Alongside that, I work on Ethereum's core clients, where I'm in the top 100 go-ethereum
+          contributors, and on post-quantum security. I built a post-quantum blockchain for a client
+          that reached mainnet.
         </p>
       </section>
 
       <nav className="tracks" aria-label="Choose a track">
-        {tracks.map((t) => (
-          <Link
-            key={t.id}
-            to={t.path}
-            className={t.secondary ? "track-row secondary" : "track-row"}
-            data-track={t.id}
-          >
-            <span className="t-index">{t.index}</span>
-            <span className="t-body">
-              <span className="t-discipline">
-                {t.discipline}
-                {t.status && <span className="t-status">{t.status}</span>}
+        {tracks
+          .filter((t) => !t.hidden)
+          .map((t) => (
+            <Link key={t.id} to={t.path} className="track-row" data-track={t.id}>
+              <span className="t-index">{t.index}</span>
+              <span className="t-body">
+                <span className="t-discipline">
+                  {t.discipline}
+                  {t.status && <span className="t-status">{t.status}</span>}
+                </span>
+                <h2>{t.name}</h2>
+                <p className="t-blurb">{t.blurb}</p>
               </span>
-              <h2>{t.name}</h2>
-              <p className="t-blurb">{t.blurb}</p>
-              <span className="t-proof">
-                {t.proof.map((p) => (
-                  <span key={p}>{p}</span>
-                ))}
-              </span>
-            </span>
-            <span className="t-enter">read →</span>
-          </Link>
-        ))}
+              <span className="t-enter">read →</span>
+            </Link>
+          ))}
       </nav>
 
       <footer className="site-footer">

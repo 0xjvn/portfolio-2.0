@@ -49,12 +49,12 @@ export interface Track {
   name: string;
   discipline: string;
   blurb: string;
-  proof: string[];
+  /** Short label used in the header and footer menus. */
+  nav: string;
+  /** Left out of the homepage list and the menus; the page itself still works. */
+  hidden?: boolean;
   status?: string;
-  /** Rendered smaller on the landing page, below the two main tracks. */
-  secondary?: boolean;
 }
-
 
 /** The three doors on the landing page. Order here is the display order. */
 export const tracks: Track[] = [
@@ -66,7 +66,7 @@ export const tracks: Track[] = [
     discipline: "AI products & customer deployment",
     blurb:
       "SupplyIQ, the LLM document product I built alone, and the domain packs that adapt one shared engine to each customer.",
-    proof: ["SupplyIQ · sole engineer", "95%+ accuracy", "2 to 4 weeks per customer"],
+    nav: "FDE",
   },
   {
     id: "blockchain",
@@ -76,7 +76,7 @@ export const tracks: Track[] = [
     discipline: "Ethereum core & post-quantum security",
     blurb:
       "Merged work in Ethereum's execution and consensus clients, a post-quantum chain built for a client, and notes on post-quantum migration for consensus clients.",
-    proof: ["go-ethereum · top 100", "post-quantum chain on mainnet", "PQ-Eth2 author"],
+    nav: "Protocol",
   },
   {
     id: "software",
@@ -86,8 +86,7 @@ export const tracks: Track[] = [
     discipline: "Backend & distributed systems",
     blurb:
       "The backend pieces that tend to become painful later: workflows, access control, and systems that need to recover after failure.",
-    proof: ["NestJS · Temporal", "hexagonal architecture", "0-to-1 systems"],
-    secondary: true,
+    nav: "Software",
   },
 ];
 
@@ -113,18 +112,18 @@ export const contributions: RepoContribution[] = [
     language: "Go",
     prs: [
       {
+        number: 33832,
+        title: "core: implement EIP-7954, raise the maximum contract size",
+        url: "https://github.com/ethereum/go-ethereum/pull/33832",
+        merged: "2026-03",
+        note: "validated against the full execution-specs state test suite",
+      },
+      {
         number: 34978,
         title: "core/rawdb/eradb: support .ere files in the era store",
         url: "https://github.com/ethereum/go-ethereum/pull/34978",
         merged: "2026-06",
         note: "groundwork for history expiry",
-      },
-      {
-        number: 34714,
-        title: "cmd/geth: add Prague pruning points for Hoodi",
-        url: "https://github.com/ethereum/go-ethereum/pull/34714",
-        merged: "2026-04",
-        note: "history-pruning boundaries for the Hoodi testnet",
       },
       {
         number: 33198,
@@ -134,24 +133,11 @@ export const contributions: RepoContribution[] = [
         note: "removes redundant dials in the devp2p layer",
       },
       {
-        number: 33832,
-        title: "core: implement EIP-7954 - raise the maximum contract size",
-        url: "https://github.com/ethereum/go-ethereum/pull/33832",
-        merged: "2026-03",
-        note: "validated against the full execution-specs state test suite",
-      },
-      {
         number: 33709,
         title: "internal/ethapi: add blockTimestamp to eth_getTransaction*",
         url: "https://github.com/ethereum/go-ethereum/pull/33709",
         merged: "2026-02",
         note: "aligns with the Execution API spec; saves consumers a block lookup",
-      },
-      {
-        number: 33486,
-        title: "core: clean up finalized block on rewind in setHeadBeyondRoot",
-        url: "https://github.com/ethereum/go-ethereum/pull/33486",
-        merged: "2025-12",
       },
       {
         number: 33444,
@@ -161,10 +147,17 @@ export const contributions: RepoContribution[] = [
         note: "engine-API behaviour fix for pre-fork requests",
       },
       {
-        number: 31804,
-        title: "accounts/abi/abigen: remove unnecessary test files",
-        url: "https://github.com/ethereum/go-ethereum/pull/31804",
-        merged: "2025-05",
+        number: 34714,
+        title: "cmd/geth: add Prague pruning points for Hoodi",
+        url: "https://github.com/ethereum/go-ethereum/pull/34714",
+        merged: "2026-04",
+        note: "history-pruning boundaries for the Hoodi testnet",
+      },
+      {
+        number: 33486,
+        title: "core: clean up finalized block on rewind in setHeadBeyondRoot",
+        url: "https://github.com/ethereum/go-ethereum/pull/33486",
+        merged: "2025-12",
       },
     ],
   },
@@ -226,12 +219,12 @@ export const draftWork = {
 
 export const experience: ExperienceEntry[] = [
   {
-    org: "Ethereum - open source",
-    role: "Core contributor",
-    period: "2025 - present",
+    org: "Ethereum (open source)",
+    role: "Open source contributor",
+    period: "2025–present",
     location: "Remote",
     summary:
-      "Top 100 of roughly 1,400 all-time go-ethereum contributors. Geth is Ethereum's primary execution client and secures more than $300B in assets.",
+      "Top 100 of roughly 1,400 all-time go-ethereum contributors. Geth is Ethereum's primary execution client.",
     groups: [
       {
         bullets: [
@@ -245,21 +238,20 @@ export const experience: ExperienceEntry[] = [
   {
     org: "Vlinder Labs",
     role: "Software Engineer",
-    period: "2023 - present",
+    period: "2023–present",
     location: "Bangalore, India",
     groups: [
       {
         heading: "Protocol engineering",
         bullets: [
           "Built a post-quantum blockchain for a client, swapping ECDSA for SLH-DSA signatures and reworking the transaction format, mempool and propagation to carry much larger signatures.",
-          "Cut signature verification from 30 ms to 3 ms with O3 compiler settings, which raised block throughput fivefold. The chain reached mainnet after 200K+ testnet transactions in two months.",
+          "Cut signature verification from 30 ms to 3 ms with an -O3 build and AVX-512 acceleration, which raised block throughput fivefold. The chain reached mainnet after 200K+ testnet transactions in two months.",
         ],
       },
       {
         heading: "Blockchain infrastructure",
         bullets: [
-          "Built Monarcha, a chain-agnostic blockchain orchestration engine (Ethereum, Polygon, LacChain) as microservices: a transaction core, a queue-based broadcaster, a deduplicating block listener and a safety net that recovers stuck transactions.",
-          "Built the backend and blockchain side of a parametric insurance product on Monarcha, with over $2M in policies recorded on chain.",
+          "Built a platform-agnostic chain integration pipeline as microservices, across Ethereum, Polygon and LacChain: transaction signing, queue-based broadcasting, deduplicated event listening, and recovery for stuck transactions.",
         ],
       },
       {
@@ -274,7 +266,7 @@ export const experience: ExperienceEntry[] = [
   {
     org: "National Engineering College / tech summits",
     role: "Visiting mentor & speaker",
-    period: "2024 - present",
+    period: "2024–present",
     location: "India",
     groups: [
       {
@@ -306,20 +298,20 @@ export const skills: { label: string; items: string }[] = [
 
 export const education = {
   degree: "B.E. Computer Science & Engineering",
-  school: "Anna University - National Engineering College",
-  period: "2020 - 2024",
+  school: "Anna University, National Engineering College",
+  period: "2020–2024",
   detail: "9.1/10 CGPA, honors, top 5% of cohort",
 };
 
 export const recognition = [
   {
-    title: "STRAT-EX - Chainlink hackathon",
+    title: "STRAT-EX, Chainlink hackathon",
     detail:
       "Automated decentralized trading agent on Chainlink + Uniswap, built with a five-person team across four countries.",
     url: "https://devpost.com/software/unibot-cr9myz",
   },
   {
-    title: "GeeksforGeeks - institution rank 1",
+    title: "GeeksforGeeks, institution rank 1",
     detail: "3,000+ data-structures and algorithms problems solved across platforms.",
   },
 ];

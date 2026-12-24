@@ -7,7 +7,7 @@ export default function Contributions() {
         <span className="index">01</span> Client contributions
       </h2>
       <p className="contrib-preamble">
-        These PRs are merged and linked. Recent work covers era files and
+        Selected merged PRs, strongest first. Recent work covers era files and
         history expiry across Geth, both Lodestar clients, and the e2store
         spec. On go-ethereum I rank in the top 100 of roughly 1,400 all-time{" "}
         <a href={identity.gethContributions} target="_blank" rel="noreferrer">

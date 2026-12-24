@@ -9,7 +9,7 @@
   --paper-raised: #efeadf;
   --ink: #1f1c17;
   --ink-soft: #56514a;
-  --ink-faint: #8b8478;
+  --ink-faint: #6f695f;
   --line: #ddd6c8;
   --line-strong: #c4bba9;
   --accent: #9a3b26;
@@ -35,7 +35,7 @@
     --paper-raised: #201d18;
     --ink: #e9e4d9;
     --ink-soft: #ada695;
-    --ink-faint: #7c7566;
+    --ink-faint: #8f887a;
     --line: #33302a;
     --line-strong: #4a453b;
     --accent: #d97757;
@@ -787,20 +787,7 @@ p {
   margin-bottom: 0.9rem;
 }
 
-.track-row .t-proof {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 0.75rem;
-  font-family: var(--font-mono);
-  font-size: var(--step--1);
-  color: var(--ink-faint);
-}
 
-.track-row .t-proof span:not(:last-child)::after {
-  content: "·";
-  margin-left: 0.75rem;
-  color: var(--line-strong);
-}
 
 .track-row .t-enter {
   font-family: var(--font-mono);
@@ -1020,7 +1007,7 @@ p {
 }
 
 /* ---------------------------------------------------------------------------
-   Landing additions: secondary track, case-study subheads
+   Landing additions: case-study subheads
 --------------------------------------------------------------------------- */
 
 .landing-hero .lede + .lede {
@@ -1029,18 +1016,8 @@ p {
 
 
 
-.track-row.secondary {
-  padding: 1.5rem 0;
-}
 
-.track-row.secondary h2 {
-  font-size: var(--step-1);
-}
 
-.track-row.secondary .t-blurb {
-  font-size: var(--step--1);
-  margin-bottom: 0.6rem;
-}
 
 .intro .lede + .lede {
   margin-top: 0.25rem;
