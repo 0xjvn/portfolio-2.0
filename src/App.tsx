@@ -14,7 +14,7 @@ const siteUrl = "https://portfolio.jeevansid.tech";
 
 const pageMetadata: Record<string, { title: string; description: string }> = {
   "/": {
-    title: "Jeevan Siddharth | Software engineer, forward deployed AI",
+    title: "Jeevan Siddharth | Software engineer, AI products and Ethereum",
     description:
       "I build AI products for enterprise operations teams, and work on Ethereum clients and post-quantum security. Sole engineer on SupplyIQ at Vlinder.",
   },

@@ -7,10 +7,10 @@ import type { ExperienceEntry } from "./site";
 
 export const softwareIntro = {
   kicker: "Software Engineering · Backend & distributed systems",
-  headline: "I build backends that fail loudly and recover cleanly.",
+  headline: "I build backends for long-running work, access control and recovery after failure.",
   lede: [
-    "I work mostly in TypeScript, NestJS, and Go. The job is usually a system with awkward failure modes, a workflow that outlives a request, or a product rule that has to survive contact with production.",
-    "A lot of my work starts at zero. I design the data model, write the slow or fragile part, then keep going until the thing is useful to the people who asked for it.",
+    "I work mostly in TypeScript, NestJS and Go: workflows that outlive a request, permissions that span services, and jobs that resume after a crash.",
+    "Most of it starts from zero: I design the data model, build the fragile part first, and keep going until the people who asked for it are using it.",
   ],
 };
 
@@ -30,11 +30,11 @@ export const softwareWork: ExperienceEntry = {
       ],
     },
     {
-      heading: "Reliability, security & performance",
+      heading: "Reliability & security",
       bullets: [
         "Own the authentication and authorization path. That includes OAuth 2.0 with PKCE, JWT-based SSO, and RBAC and ABAC policies across services.",
-        "Built a post-quantum blockchain for a client with SLH-DSA signatures and rewrote the payload format to carry them. It reached mainnet.",
-        "Cut signature verification from 30 ms to 3 ms with an -O3 build and AVX-512 acceleration. Throughput increased fivefold.",
+        "Built a chain integration pipeline as microservices: transaction signing, queue-based broadcasting, deduplicated event listening, and recovery for stuck transactions.",
+        "Built SupplyIQ's backend, evals and Azure deployment end to end.",
       ],
     },
   ],
@@ -57,7 +57,7 @@ export const softwareSkills: { label: string; items: string }[] = [
   {
     label: "Backend",
     items:
-      "NestJS · Temporal.io · GraphQL · MongoDB · TypeORM · hexagonal architecture · ports & adapters",
+      "NestJS · Temporal.io · GraphQL · PostgreSQL · MongoDB · TypeORM · hexagonal architecture · ports & adapters",
   },
   {
     label: "Reliability",

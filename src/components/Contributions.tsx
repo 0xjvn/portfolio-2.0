@@ -7,16 +7,15 @@ export default function Contributions() {
         <span className="index">01</span> Client contributions
       </h2>
       <p className="contrib-preamble">
-        Selected merged PRs, strongest first. Recent work covers era files and
-        history expiry across Geth, both Lodestar clients, and the e2store
-        spec. On go-ethereum I rank in the top 100 of roughly 1,400 all-time{" "}
+        Selected merged PRs, strongest first, from 10+ merged in go-ethereum. Recent work covers era
+        files and history expiry across Geth, both Lodestar clients, and the e2store spec. See{" "}
         <a href={identity.gethContributions} target="_blank" rel="noreferrer">
-          contributors
+          all my go-ethereum commits
         </a>
         .
       </p>
 
-      {contributions.map((repo) => (
+      {contributions.slice(0, 1).map((repo) => (
         <div className="repo-block" key={repo.repo}>
           <div className="repo-head">
             <h3>
@@ -45,6 +44,30 @@ export default function Contributions() {
           </ul>
         </div>
       ))}
+
+      <div className="repo-block">
+        <div className="repo-head">
+          <h3>Consensus clients &amp; specs</h3>
+          <span className="repo-meta">Consensus layer · TypeScript, Zig, Spec</span>
+        </div>
+        <p className="contrib-preamble" style={{ marginBottom: 0 }}>
+          Matching era-file fixes in{" "}
+          {contributions.slice(1).map((repo, i, rest) => (
+            <span key={repo.repo}>
+              {i > 0 && (i === rest.length - 1 ? " and " : ", ")}
+              {repo.repo === "e2store-format-specs"
+                ? "the e2store format spec"
+                : repo.repo === "lodestar"
+                  ? "Lodestar"
+                  : repo.repo}{" "}
+              <a href={repo.prs[0].url} target="_blank" rel="noreferrer">
+                #{repo.prs[0].number}
+              </a>
+            </span>
+          ))}
+          .
+        </p>
+      </div>
 
       <div className="contrib-footnote">
         <p>

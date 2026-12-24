@@ -171,7 +171,7 @@ export const fdeToolbox: Fact[] = [
 export const protocolDepth = {
   heading: "Protocol and post-quantum depth",
   body: [
-    "I'm in the top 100 go-ethereum contributors, with merged work across Geth, Lodestar, lodestar-z and the e2store spec. I also write PQ-Eth2, notes on post-quantum migration for consensus clients.",
-    "For forward deployed work, this means I can go below the API when a customer's integration touches crypto rails, down to the client and the transaction.",
+    "I'm in the top 100 go-ethereum contributors, with merged work across Geth, Lodestar, lodestar-z and the e2store spec. I also wrote PQ-Eth2, notes on post-quantum migration for consensus clients.",
+    "The closest I've come to a customer's crypto rails is Vlinder's chain integration pipeline: signing, queue-based broadcasting, deduplicated event listening and recovery for stuck transactions. With client-level work in Geth behind it, I can debug an integration below the API, down to the node and the transaction.",
   ],
 };

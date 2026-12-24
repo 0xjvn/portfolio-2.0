@@ -20,7 +20,7 @@ Jeevan is a Software Engineer at Vlinder and the sole engineer on [SupplyIQ](htt
 - Built a post-quantum blockchain with SLH-DSA signatures for a client; it reached mainnet.
 - Built a platform-agnostic chain integration pipeline across Ethereum, Polygon and LacChain.
 - Built backend systems with TypeScript, NestJS, Temporal, OAuth 2.0, RBAC, ABAC and DAG scheduling.
-- Author of [PQ-Eth2](https://pq-eth2.jeevansid.tech/), notes on post-quantum migration in Ethereum consensus clients.
+- Author of [PQ-Eth2](https://pq-eth2.jeevansid.tech/), book-length notes on post-quantum migration in Ethereum consensus clients, kept as a reference.
 
 ## Contact
 

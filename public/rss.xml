@@ -13,12 +13,5 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0530</pubDate>
       <description>SupplyIQ, built alone from proof of concept to production, and the domain packs that adapt one shared engine to each customer.</description>
     </item>
-    <item>
-      <title>SupplyIQ and forward deployed engineering</title>
-      <link>https://portfolio.jeevansid.tech/fde</link>
-      <guid isPermaLink="true">https://portfolio.jeevansid.tech/fde</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0530</pubDate>
-      <description>Lead development of SupplyIQ at Vlinder, an LLM-powered B2B product that moved from proof of concept to production.</description>
-    </item>
   </channel>
 </rss>

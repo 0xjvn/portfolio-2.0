@@ -9,7 +9,7 @@ export default function Writing() {
       <div className="writing-item">
         <h3>
           <a href={pqEth2.url}>{pqEth2.title}</a>
-          <span className="status">in progress</span>
+          <span className="status">reference</span>
         </h3>
         <p>{pqEth2.line}</p>
       </div>
